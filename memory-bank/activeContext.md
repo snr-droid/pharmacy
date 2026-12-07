@@ -2,6 +2,12 @@
 
 Newest first. Update at every milestone, not batched at session end. This file is the compaction-recovery anchor: current state machine position and loose conversational context land here (per WORKFLOW.md §2).
 
+## 2026-12-07 — Task: find why Eupry loses pharmacies
+
+- State: **BUILD**, cycle 1. Owner redirected scope: deeper dive on call transcripts + concrete product gaps (plan in `todo.md`). 4 read agents running (calls x2, lost deals, tickets).
+- Discovery (DWH, read-only): pharmacy deals use `dbo.Deal.icp_industry_sync = 'pharmacy'` (438 deals: 332 won, 89 lost, rest open/other). Top coded lost reasons: Expensive, Parked/not mature, Lost to competitor, Lost contact.
+- Scope: both lost deals and churned customers.
+
 ## 2026-12-07 — Workflow initialized (interview mode)
 
 - Memory bank filled from the owner interview. No code exists.
