@@ -4,6 +4,16 @@
 
 Name "pharmacy" is a working name (owner, 2026-12-07).
 
+## Operating model
+
+**Replicate the Flatpay model** (owner, 2026-12-07):
+
+1. One sales rep drives from pharmacy to pharmacy.
+2. At each visit, the rep sets up the customer and the devices in the Eupry system.
+3. After the visit, the customer is self-running. No further help from Eupry staff is needed.
+
+All goals below serve this model.
+
 ## Goals
 
 1. **Support a go-to-market (GTM) push for pharmacies** — explore and record how this project can help Eupry sell to pharmacies.
