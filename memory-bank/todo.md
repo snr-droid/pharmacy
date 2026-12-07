@@ -4,15 +4,20 @@ Per CLAUDE.md: plans land here as checkable items before implementation starts. 
 
 ## Current task
 
-## Plan: Find why Eupry loses pharmacies (state: PLAN, awaiting approval, cycle 0)
+## Plan: Find why Eupry loses pharmacies (state: BUILD, cycle 1)
 
-Scope: (A) lost deals = HubSpot deals with `dbo.Deal.icp_industry_sync = 'pharmacy'` and `StageLabel = 'Closed lost'`; (B) churned customers = pharmacy accounts with ended subscriptions and no successor (`logger.subscription`, interim churn rules).
+Owner change 2026-12-07: deeper dive on call transcripts; output = concrete gaps with the current product.
 
-- [ ] 1. Lost deals: loss rate per year, market, deal source, deal size, product type, partner deal, owner.
-- [ ] 2. Lost deals: coded reasons (`lost_deal_reasons_new`), free text (`lost_reason__elaborate_if_relevant`), `competitor`.
-- [ ] 3. Churn: link pharmacy deals to accounts (`logger.order.deal_id`), count churned accounts and MRR per year and market, churn type label (`churn_reason`, CAUTION), tenure.
-- [ ] 4. Qualitative: read call/meeting transcripts and notes on a sample of lost and churned pharmacies.
-- [ ] 5. Synthesis: rank reasons with evidence; mark which reasons a fast on-site setup can address.
+Sources (DWH, read-only; pharmacy = `dbo.Company.icp_industry` / `dbo.Deal.icp_industry_sync` = 'pharmacy'):
+- `dbo.call_transcript`: 133 calls with pharmacy companies (2026), 80 >= 2,000 chars. No Fathom meeting transcript matched a pharmacy domain.
+- Lost deals (89): coded reason, free text (37), NOTE 102, MEETING 38, CALL 132, INCOMING_EMAIL 334.
+- `dbo.Ticket`: 2,161 tickets on pharmacy companies (support, onboarding, termination).
+
+- [ ] 1. Call transcripts, even ids (agent).
+- [ ] 2. Call transcripts, odd ids (agent).
+- [ ] 3. Lost-deal history: free text, notes, meetings, incoming email (agent).
+- [ ] 4. Tickets: terminations, recurring product problems, NPS/CSAT, onboarding time (agent).
+- [ ] 5. Synthesis: rank gaps with evidence; mark what a fast on-site setup can solve.
 - [ ] 6. Write findings to `productContext.md#Loss analysis`; summary in chat.
 
 ## Review
