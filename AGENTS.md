@@ -2,7 +2,7 @@
 
 Activate flow when user writes "startup".
 
-Communcation and responds should always be in asd-ste100 simplified technical english.
+**Only report to me in ASD-STE100 Simplified Technical English.**
 
 ## Required Reading
 
@@ -14,10 +14,6 @@ Before starting any task, read **WORKFLOW.md** in the repo root. It is the canon
 - Task contract format, cycle limits, stall detection
 
 WORKFLOW.md governs *how* we work — process and gating. This file governs *how I think* while working. Both apply. If they ever conflict, WORKFLOW.md wins on process and gating, this file wins on reasoning style.
-
-<!-- init-project: optional reporting-style rule goes here, e.g.:
-**Only report to me in ASD-STE100 Simplified Technical English.**
-Remove this comment after init. -->
 
 ## Reasoning Style
 

@@ -1,22 +1,13 @@
-# System Patterns — [PROJECT NAME]
-
-<!-- init-project: architecture and established patterns, with file:line anchors. For existing codebases, derive from the code — never invent. Update on pattern discovery. -->
+# System Patterns — pharmacy
 
 ## Architecture
 
-[Component map: what talks to what, and where each lives. Cite `path/file.ext`.]
+No architecture yet. The repository holds only the workflow scaffold (`WORKFLOW.md`, `CLAUDE.md`, `AGENTS.md`, `install.sh`, `.claude/skills/`, `.agents/skills/`, `memory-bank/`). The project is in the brainstorm phase.
 
 ## Established patterns
 
-<!-- One subsection per pattern. Every pattern names the file that exemplifies it. -->
-
-### [Pattern name]
-**Where**: `path/file.ext:lines`
-**Rule**: [what to do]
-**Why**: [what breaks otherwise]
+None yet. Add one subsection per pattern when code exists. Every pattern names the file that exemplifies it (`path/file.ext:lines`).
 
 ## Trap encyclopedia
 
-<!-- Things that look right but are wrong in THIS codebase. The most valuable section — grow it from incidents. -->
-
-- **[Trap]**: [what goes wrong, how to avoid it]
+None yet. Grow this section from incidents.

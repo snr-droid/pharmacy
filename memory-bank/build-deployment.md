@@ -1,15 +1,13 @@
-# Build & Deployment — [PROJECT NAME]
-
-<!-- init-project: exact procedures, not descriptions. A fresh session should be able to deploy from this file alone. -->
+# Build & Deployment — pharmacy
 
 ## Local setup
 
-1. [Step]
+No setup yet. No code exists (brainstorm phase).
 
 ## Deploy
 
-1. [Exact command/procedure — note anything that does NOT deploy (e.g. "pushes to GitHub do not deploy")]
+None. The project runs local only. Deploy target is an open item (`activeContext.md#Open items`).
 
 ## Post-deploy checklist
 
-- [ ] [Verification step — how to confirm the deploy actually worked]
+None yet.

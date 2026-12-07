@@ -1,17 +1,13 @@
-# Project Rules — [PROJECT NAME]
-
-<!-- init-project: coding standards + hard rules. Incident-backed rules cite the incident. Update when new patterns emerge. -->
+# Project Rules — pharmacy
 
 ## Coding standards
 
-- [Naming, structure, style conventions specific to this repo]
+Open item: no code exists. Fill when the stack is decided.
 
 ## Hard rules (incident-backed)
 
-<!-- Rules earned from things that went wrong. Format: rule, then the incident that created it. -->
-
-- **[Rule]** — [date/incident that made this a rule]
+None yet. Format: rule, then the incident that created it.
 
 ## Reporting rules
 
-- [How to present results to the user, if the project has specific requirements]
+- **Report to the owner in ASD-STE100 Simplified Technical English.** Source: `CLAUDE.md:5`.

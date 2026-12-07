@@ -19,7 +19,7 @@ Per WORKFLOW.md: Fast Track loads the current month README; Standard Discovery a
 | [lessons.md](lessons.md) | Patterns learned from corrections (review at session start) |
 | [September 2026](tasks/2026-09/README.md) | Monthly task log |
 | [Codex workflow skills](tasks/2026-09/260910_codex-workflow-skills.md) | Codex skills conversion and validation |
+| [December 2026](tasks/2026-12/README.md) | Monthly task log |
 
-Repo root: `WORKFLOW.md` (process protocol), `CLAUDE.md` (reasoning style + repo hard rules). Everything else the workflow writes lives in this folder.
+Repo root: `WORKFLOW.md` (process protocol), `CLAUDE.md` / `AGENTS.md` (reasoning style + reporting rule). Everything else the workflow writes lives in this folder.
 
-<!-- init-project: add optional files here when the project needs them (e.g. database-schema.md for data-heavy projects). Update this table whenever a memory-bank file is added or removed. -->
