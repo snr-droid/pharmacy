@@ -1,11 +1,18 @@
-# Active Context — [PROJECT NAME]
+# Active Context — pharmacy
 
 Newest first. Update at every milestone, not batched at session end. This file is the compaction-recovery anchor: current state machine position and loose conversational context land here (per WORKFLOW.md §2).
 
-## YYYY-MM-DD — [milestone]
+## 2026-12-07 — Workflow initialized (interview mode)
 
-- [What happened, with commit hashes / file refs where relevant]
+- Memory bank filled from the owner interview. No code exists.
+- Reporting rule set in `CLAUDE.md:5` / `AGENTS.md:5`: ASD-STE100 Simplified Technical English.
+- Phase: **brainstorm**. No state machine task in progress.
 
 ## Open items
 
-- [Open question or in-flight thread — enough detail that a fresh session can pick it up]
+- **Stack** — undecided. An iPad app is an idea, not a decision.
+- **Hosting/deploy target** — local only for now; target undecided.
+- **Eupry system integration** — how a new flow creates accounts and adds loggers in the Eupry system (API, admin UI, other) is unknown.
+- **Loss analysis** — main reason Eupry loses pharmacies is unknown. Needs data (deals, churn, sales rep input).
+- **Adoption path** — how sales reps get and start to use the flow is not defined.
+- **Hard constraints** — no security/compliance constraints were given. Confirm if pharmacy contact data or GDPR rules apply when the flow collects contact info.

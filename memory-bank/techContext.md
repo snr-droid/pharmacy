@@ -1,24 +1,20 @@
-# Tech Context — [PROJECT NAME]
-
-<!-- init-project: stack facts an agent needs before touching code. Update on new tech adoption. -->
+# Tech Context — pharmacy
 
 ## Stack
 
-- **Language/runtime**: [x]
-- **Framework/libraries**: [x]
-- **Data**: [x]
-- **Hosting/deploy**: [x]
+- **Language/runtime**: Undecided (owner, 2026-12-07).
+- **Framework/libraries**: Undecided. An iPad app is one idea under exploration, not a decision.
+- **Data**: Undecided.
+- **Hosting/deploy**: Local only during brainstorm phase. Target undecided.
 
 ## Auth & secrets
 
-- [How auth works; where secrets live (.env keys by NAME only — never values)]
+- None yet. No code and no secrets in the repository.
 
 ## Environment variables
 
-| Variable | Purpose | Where set |
-|---|---|---|
-| [VAR] | [what it does] | [.env / platform] |
+None yet.
 
 ## External services
 
-- [Service — what it is used for, dashboard/console link]
+- **Eupry system (Eupry monitoring)** — the system the fridge and loggers must be set up in. The project supports it and does not replace it. Integration method (API, admin UI, other) is an open item.

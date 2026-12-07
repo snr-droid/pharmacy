@@ -1,17 +1,22 @@
-# Product Context — [PROJECT NAME]
-
-<!-- init-project: why the project exists from the user's side. Update quarterly or on strategy shifts. -->
+# Product Context — pharmacy
 
 ## Why it exists
 
-[The problem, in the words of the people who have it.]
+Eupry wants to sell to pharmacies. Fridge setup in the Eupry system must be as seamless as possible, so a sales rep can do it during the sales visit (owner, 2026-12-07).
+
+## Baseline (current state)
+
+- **2026-12-07 — Sales reps do no setup today.** Fridge/account setup is not part of the pharmacy sales visit. (owner)
 
 ## Observed use cases
 
-<!-- Add real, observed usage here as it happens — not hypothetical ones. -->
+- None yet. Add real, observed usage here as it happens — not hypothetical use cases.
 
-- [Date — who asked for what, what they did with it]
+## Ideas under exploration (not decided)
+
+- iPad app: scan loggers, add them to an account, place them in the fridge, capture the pharmacy contacts' info.
+- Loss analysis: find the main reason Eupry loses pharmacies.
 
 ## Adoption path
 
-[How new users find and start using this.]
+Open item — not yet defined. Expected path: sales reps use the flow on pharmacy visits during the GTM push.

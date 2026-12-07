@@ -1,15 +1,17 @@
-# Progress — [PROJECT NAME]
-
-<!-- init-project: status ledger. Update on major features, not every commit. -->
+# Progress — pharmacy
 
 ## Shipped / decided
 
-- [Feature or decision — date, one line]
+- 2026-12-07 — Workflow initialized; memory bank filled (interview mode).
+- 2026-12-07 — Vision set: fast and simple pharmacy fridge setup during a sales visit.
+- 2026-12-07 — Phase decided: brainstorm first, build later.
 
 ## Open
 
-- [In progress or committed-to work]
+- Brainstorm: how to support the pharmacy GTM push.
+- Brainstorm: fast on-site account setup (iPad scan-and-add idea).
+- Explore: main reason Eupry loses pharmacies.
 
 ## Stale / parked
 
-- [Things started and deliberately paused, with why — so they are not accidentally resurrected]
+- None.
