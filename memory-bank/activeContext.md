@@ -4,7 +4,8 @@ Newest first. Update at every milestone, not batched at session end. This file i
 
 ## 2026-12-07 — Task: find why Eupry loses pharmacies
 
-- State: **BUILD**, cycle 1. Owner redirected scope: deeper dive on call transcripts + concrete product gaps (plan in `todo.md`). 4 read agents running (calls x2, lost deals, tickets).
+- State: **APPROVAL**, cycle 1. Owner redirected scope: deeper dive on call transcripts + concrete product gaps. Findings in `productContext.md#Loss analysis (2026-12-07)`.
+- Key result: losses come before the deal (incumbent lock-in, price, no quick price), at the deal (price, subscription model) and after the deal (connectivity/alarm reliability is the top controllable churn reason). On-site setup fixes switching effort, speed and first install, not reliability.
 - Discovery (DWH, read-only): pharmacy deals use `dbo.Deal.icp_industry_sync = 'pharmacy'` (438 deals: 332 won, 89 lost, rest open/other). Top coded lost reasons: Expensive, Parked/not mature, Lost to competitor, Lost contact.
 - Scope: both lost deals and churned customers.
 
