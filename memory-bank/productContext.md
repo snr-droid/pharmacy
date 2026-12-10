@@ -72,7 +72,9 @@ Counter-evidence: deal 8511016429 was offered online setup with pre-connected lo
 
 ### Competitor deep dive: SmartSense by Digi (2026-12-10)
 
-- **Which company**: SmartSense by Digi International, also called DigiSense (call 513111057624: "the smart sense by digi"). Not Disruptive Technologies (Norway): no pharmacy call or deal names it. It occurs in 1 deal (11187523042, Nordic logistics, 2024, lost on price) and 2 US hospital calls (503059908812, 544140086508: hospitals switched to it from Mesa Labs and from SoniQ).
+- **Which company**: SmartSense by Digi International, also called DigiSense (call 513111057624: "the smart sense by digi"). **Disruptive Technologies (Norway) is now part of SmartSense**: Digi signed the acquisition on 2026-09-30 and closed it on 2026-11-24 ($130M; Digi FY2026 10-K, Business Wire). DT adds small, low-power sensors with up to 15-year battery life and gives SmartSense its first real European presence (customers in 25+ countries).
+- **DT in our data** (names it directly; all before or near the acquisition): 1 deal (11187523042, Nordic logistics, 2024, lost on price: "much cheaper, we can't compete") and 2 US hospital calls (503059908812, 544140086508: hospitals switched to DT from Mesa Labs and from SoniQ). No pharmacy call or deal names DT.
+- **Implication**: the US pharmacy incumbent (SmartSense) now also owns the low-price sensor that beat us in the Nordics. Expect SmartSense/DT in European pharmacy deals, where Eupry's pharmacy base is (Nordics 42 of 89 lost deals).
 - **Evidence**: 17 recorded pharmacy calls name SmartSense/DigiSense (2026-05 to 2026-09), almost all US VitalCare franchise sites from one outbound campaign. No closed-lost deal records SmartSense. "Losing" here = we do not displace the incumbent.
 - **Why they stay with SmartSense**:
   1. It works; no reason to change (515110770902 "haven't really had any issues… they have an app"; 516277692617; 512893892812).
@@ -81,7 +83,7 @@ Counter-evidence: deal 8511016429 was offered online setup with pre-connected lo
   4. Product gap: SmartSense has a cellular connection; Eupry is WiFi only and cannot show the temperature in a power or WiFi outage (490303363262).
   5. Our pitch does not hold: reps said DigiSense is temperature only and alerts only on a PC; customers said it has humidity (513111057624) and an app (515110770902). Price is the only clear lever, and customers often do not know what they pay.
   6. The rep can only reach a staff member, not the owner who decides (512893892812, 513928628429).
-- **Data gap**: no SmartSense profile in Eupry's competitor library; reported to the DWH team on 2026-12-10.
+- **Data gap**: no SmartSense profile in Eupry's competitor library (generated 2026-10-22, before the deal closed), and no record of the Digi–DT acquisition; reported to the DWH team on 2026-12-10.
 
 ### Limits
 
