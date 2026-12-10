@@ -72,7 +72,7 @@ Counter-evidence: deal 8511016429 was offered online setup with pre-connected lo
 
 ### Competitor deep dive: SmartSense by Digi (2026-12-10)
 
-- **Which company**: SmartSense by Digi International, also called DigiSense (call 513111057624: "the smart sense by digi"). Not Disruptive Technologies: that name occurs in 1 deal only (11187523042, Nordic logistics, 2024, lost on price).
+- **Which company**: SmartSense by Digi International, also called DigiSense (call 513111057624: "the smart sense by digi"). Not Disruptive Technologies (Norway): no pharmacy call or deal names it. It occurs in 1 deal (11187523042, Nordic logistics, 2024, lost on price) and 2 US hospital calls (503059908812, 544140086508: hospitals switched to it from Mesa Labs and from SoniQ).
 - **Evidence**: 17 recorded pharmacy calls name SmartSense/DigiSense (2026-05 to 2026-09), almost all US VitalCare franchise sites from one outbound campaign. No closed-lost deal records SmartSense. "Losing" here = we do not displace the incumbent.
 - **Why they stay with SmartSense**:
   1. It works; no reason to change (515110770902 "haven't really had any issues… they have an app"; 516277692617; 512893892812).
