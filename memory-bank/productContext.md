@@ -70,6 +70,19 @@ Counter-evidence: deal 8511016429 was offered online setup with pre-connected lo
 - The setup flow can collect data we now miss: current vendor, contract end date, decision maker, WiFi/coverage check at install.
 - Data quality: lost-reason codes under-record product gaps; the `competitor` field is not maintained after 2021; `identify_pain` and `decision_criteria` are empty on all lost deals; terminations rarely record a reason.
 
+### Competitor deep dive: SmartSense by Digi (2026-12-10)
+
+- **Which company**: SmartSense by Digi International, also called DigiSense (call 513111057624: "the smart sense by digi"). Not Disruptive Technologies: that name occurs in 1 deal only (11187523042, Nordic logistics, 2024, lost on price).
+- **Evidence**: 17 recorded pharmacy calls name SmartSense/DigiSense (2026-05 to 2026-09), almost all US VitalCare franchise sites from one outbound campaign. No closed-lost deal records SmartSense. "Losing" here = we do not displace the incumbent.
+- **Why they stay with SmartSense**:
+  1. It works; no reason to change (515110770902 "haven't really had any issues… they have an app"; 516277692617; 512893892812).
+  2. Corporate recommendation: sites use the system "recommended by corporate" and would follow corporate again (512893892812, 515110770902).
+  3. Lock-in: hardware bought, contract signed or renewed, multi-site groups must switch together (513222513878, 514905403594, 515109238005 "year three", PE group of 4 sites).
+  4. Product gap: SmartSense has a cellular connection; Eupry is WiFi only and cannot show the temperature in a power or WiFi outage (490303363262).
+  5. Our pitch does not hold: reps said DigiSense is temperature only and alerts only on a PC; customers said it has humidity (513111057624) and an app (515110770902). Price is the only clear lever, and customers often do not know what they pay.
+  6. The rep can only reach a staff member, not the owner who decides (512893892812, 513928628429).
+- **Data gap**: no SmartSense profile in Eupry's competitor library; reported to the DWH team on 2026-12-10.
+
 ### Limits
 
 Call transcripts cover 2026 only and are mostly prospecting, not closed losses. Ticket theme counts use keywords and overlap. Ticket volume is dominated by Danish pharmacies. Counts marked "~" are approximate.
